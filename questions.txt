@@ -1,0 +1,812 @@
+question_pool2 = [
+    {"topic": "Matematik", "question": "2+2 nedir?", "choices": ["3", "4", "5", "6"], "answer": "4"},
+    {"topic": "Genel Kültür", "question": "Türkiye'nin başkenti neresidir?", "choices": ["İstanbul", "Ankara", "İzmir", "Bursa"], "answer": "Ankara"},
+    {"topic": "Tarih", "question": "İlk Osmanlı padişahı kimdir?", "choices": ["Orhan", "Osman", "Yıldırım Beyazıt", "Fatih Sultan Mehmet"], "answer": "Osman"},
+    {"topic": "Bilim", "question": "Işık hızı (m/s) nedir?", "choices": ["299792458", "150000000", "1000000000", "500000"], "answer": "299792458"},
+    {"topic": "Edebiyat", "question": "Nazım Hikmet hangi ülkeden?", "choices": ["Türkiye", "Rusya", "Fransa", "Almanya"], "answer": "Türkiye"},
+    {"topic": "Coğrafya", "question": "Dünyanın en büyük okyanusu hangisidir?", "choices": ["Atlas", "Hint", "Pasifik", "Arktik"], "answer": "Pasifik"},
+    {"topic": "Spor", "question": "Futbolda 11 oyuncu olan takım hangisidir?", "choices": ["Basketbol", "Futbol", "Voleybol", "Hentbol"], "answer": "Futbol"},
+    {"topic": "Müzik", "question": "Beethoven hangi müzik türünde ünlüdür?", "choices": ["Caz", "Klasik", "Rock", "Pop"], "answer": "Klasik"},
+    {"topic": "Sanat", "question": "Mona Lisa tablosu hangi müzede sergilenir?", "choices": ["Louvre", "British Museum", "Metropolitan", "Prado"], "answer": "Louvre"},
+    {"topic": "Teknoloji", "question": "İlk akıllı telefon hangi yıl tanıtıldı?", "choices": ["1990", "1992", "1995", "2000"], "answer": "1992"},
+    {"topic": "Türk Edebiyatı", "question": "Sinekli Bakkal romanının yazarı kimdir?", "choices": ["Orhan Pamuk", "Halide Edip Adıvar", "Reşat Nuri Güntekin", "Yakup Kadri Karaosmanoğlu"], "answer": "Halide Edip Adıvar"},
+    {"topic": "İlk Çağ Uygarlıkları", "question": "İlk Çağ uygarlıklarından hangisi yazıyı icat etmiştir?", "choices": ["Hititler", "Sümerler", "Mısırlılar", "Asurlular"], "answer": "Sümerler"},
+    {"topic": "Doğal Afetler", "question": "Tsunami felaketinde en fazla zarar gören Güney Asya ülkesi hangisidir?", "choices": ["Tayland", "Endonezya", "Hindistan", "Filipinler"], "answer": "Endonezya"},
+    {"topic": "Müzik - Eurovision", "question": "2003 yılında Eurovision Şarkı Yarışması'nda Türkiye'yi temsil eden ve birinci olan sanatçı kimdir?", "choices": ["Tarkan", "Sertap Erener", "Ajda Pekkan", "Hadise"], "answer": "Sertap Erener"},
+    {"topic": "Atatürk ve Türkiye Cumhuriyeti", "question": "Mustafa Kemal Atatürk’ün nüfusa kayıtlı olduğu il hangisidir?", "choices": ["İstanbul", "Ankara", "Gaziantep", "Samsun"], "answer": "Gaziantep"},
+    {"topic": "Uluslararası Kuruluşlar", "question": "Dünya Sağlık Örgütünün kısaltılmış ismi nedir?", "choices": ["WHO", "UNICEF", "FAO", "IMF"], "answer": "WHO"},
+    {"topic": "Matematik", "question": "Romen rakamında hangi sayı yoktur?", "choices": ["100", "0", "50", "10"], "answer": "0"},
+    {"topic": "Fizik", "question": "Bir gün kaç saniyedir?", "choices": ["3600", "43200", "86400", "100000"], "answer": "86400"},
+    {"topic": "Dinler Tarihi", "question": "Üç büyük din tarafından kutsal sayılan şehir hangisidir?", "choices": ["Mekke", "Roma", "Kudüs", "İstanbul"], "answer": "Kudüs"},
+    {"topic": "Türkiye Coğrafyası", "question": "Hangi ilimizde demiryolu yoktur?", "choices": ["Antalya", "Muğla", "Trabzon", "Sinop"], "answer": "Muğla"},
+    {"topic": "Coğrafya - Ülkeler", "question": "Hangi ülkenin iki tane başkenti vardır?", "choices": ["Güney Afrika", "Kanada", "Hollanda", "İsviçre"], "answer": "Güney Afrika"},
+    {"topic": "Türk Edebiyatı", "question": "Cevdet Bey ve Oğulları adlı eser kime aittir?", "choices": ["Orhan Pamuk", "Yaşar Kemal", "Ahmet Hamdi Tanpınar", "Peyami Safa"], "answer": "Orhan Pamuk"},
+    {"topic": "Osmanlı Tarihi", "question": "Tek kulağına küpe takan Osmanlı padişahı kimdir?", "choices": ["Kanuni Sultan Süleyman", "Yavuz Sultan Selim", "II. Mahmud", "Fatih Sultan Mehmet"], "answer": "Yavuz Sultan Selim"},
+    {"topic": "Kimya", "question": "Aspirinin hammaddesi nedir?", "choices": ["Söğüt", "Meşe", "Lale", "Ginseng"], "answer": "Söğüt"},
+    {"topic": "Fizik", "question": "Işığın en yavaş hareket ettiği ortam hangisidir?", "choices": ["Hava", "Su", "Cam", "Elmas"], "answer": "Elmas"},
+    {"topic": "Spor - Futbol", "question": "Türkiye Milli Futbol Takımı, 2002 FIFA Dünya Kupası’nda kaçıncı olmuştur?", "choices": ["Birinci", "İkinci", "Üçüncü", "Dördüncü"], "answer": "Üçüncü"},
+    {"topic": "Bilim - Astronomi", "question": "Güneş sistemindeki en büyük gezegen hangisidir?", "choices": ["Dünya", "Jüpiter", "Mars", "Satürn"], "answer": "Jüpiter"},
+    {"topic": "Matematik", "question": "Pi sayısının yaklaşık değeri nedir?", "choices": ["3", "3.14", "3.1415", "3.14159"], "answer": "3.14"},
+    {"topic": "Mitoloji", "question": "Yunan mitolojisinde aşk ve güzellik tanrıçası kimdir?", "choices": ["Hera", "Afrodit", "Artemis", "Demeter"], "answer": "Afrodit"},
+    {"topic": "Felsefe", "question": "Cogito, ergo sum (Düşünüyorum, öyleyse varım) sözünü kim söylemiştir?", "choices": ["Platon", "Aristoteles", "René Descartes", "Sokrates"], "answer": "René Descartes"},
+    {
+        "topic": "Matematik",
+        "question": "Bir üçgenin iç açılarının toplamı kaç derecedir?",
+        "choices": ["90", "180", "270", "360"],
+        "answer": "180"
+    },
+    {
+        "topic": "Genel Kültür",
+        "question": "Dünyanın en yüksek şelalesi hangisidir?",
+        "choices": ["Niagara", "Victoria", "Angel", "Iguazu"],
+        "answer": "Angel"
+    },
+    {
+        "topic": "Tarih",
+        "question": "İstanbul’u fetheden Osmanlı padişahı kimdir?",
+        "choices": ["Yavuz Sultan Selim", "Kanuni Sultan Süleyman", "Fatih Sultan Mehmet", "II. Murat"],
+        "answer": "Fatih Sultan Mehmet"
+    },
+    {
+        "topic": "Bilim",
+        "question": "En küçük atom altı parçacık nedir?",
+        "choices": ["Proton", "Elektron", "Kuark", "Nötron"],
+        "answer": "Kuark"
+    },
+    {
+        "topic": "Edebiyat",
+        "question": "Kürk Mantolu Madonna adlı romanın yazarı kimdir?",
+        "choices": ["Orhan Pamuk", "Sabahattin Ali", "Ahmet Hamdi Tanpınar", "Yaşar Kemal"],
+        "answer": "Sabahattin Ali"
+    },
+    {
+        "topic": "Coğrafya",
+        "question": "Amazon Nehri hangi kıtada bulunur?",
+        "choices": ["Asya", "Afrika", "Güney Amerika", "Avrupa"],
+        "answer": "Güney Amerika"
+    },
+    {
+        "topic": "Spor",
+        "question": "Basketbol potasının yüksekliği kaç metredir?",
+        "choices": ["2.75", "3.05", "3.50", "4.00"],
+        "answer": "3.05"
+    },
+    {
+        "topic": "Müzik",
+        "question": "Michael Jackson'un en çok satan albümü hangisidir?",
+        "choices": ["Bad", "Thriller", "Dangerous", "Off the Wall"],
+        "answer": "Thriller"
+    },
+    {
+        "topic": "Sanat",
+        "question": "Michelangelo'nun ünlü heykelinin adı nedir?",
+        "choices": ["Venüs", "Davud", "Apollon", "Laocoön"],
+        "answer": "Davud"
+    },
+    {
+        "topic": "Teknoloji",
+        "question": "İlk programlanabilir bilgisayarın adı nedir?",
+        "choices": ["Colossus", "ENIAC", "Zuse Z3", "IBM 650"],
+        "answer": "ENIAC"
+    },
+    {
+        "topic": "Astronomi",
+        "question": "Samanyolu Galaksisi'nde kaç milyar yıldız olduğu tahmin ediliyor?",
+        "choices": ["10-50 milyar", "50-100 milyar", "100-400 milyar", "500-900 milyar"],
+        "answer": "100-400 milyar"
+    },
+    {
+        "topic": "Türk Edebiyatı",
+        "question": "Mai ve Siyah adlı romanın yazarı kimdir?",
+        "choices": ["Reşat Nuri Güntekin", "Yakup Kadri Karaosmanoğlu", "Halit Ziya Uşaklıgil", "Peyami Safa"],
+        "answer": "Halit Ziya Uşaklıgil"
+    },
+    {
+        "topic": "Tarih - Osmanlı",
+        "question": "Osmanlı Devleti’nin ilk başkenti neresidir?",
+        "choices": ["Bursa", "Edirne", "İstanbul", "Söğüt"],
+        "answer": "Bursa"
+    },
+    {
+        "topic": "Kimya",
+        "question": "Periyodik tablonun ilk elementi nedir?",
+        "choices": ["Oksijen", "Hidrojen", "Karbon", "Azot"],
+        "answer": "Hidrojen"
+    },
+    {
+        "topic": "Felsefe",
+        "question": "Platon'un en ünlü eseri nedir?",
+        "choices": ["Devlet", "Nikomakhos'a Etik", "Metafizik", "Timaeus"],
+        "answer": "Devlet"
+    },
+    {
+        "topic": "Mitoloji",
+        "question": "İskandinav mitolojisinde en güçlü tanrı kimdir?",
+        "choices": ["Thor", "Loki", "Odin", "Freyr"],
+        "answer": "Odin"
+    },
+    {
+        "topic": "Dünya Coğrafyası",
+        "question": "Dünyanın en soğuk kıtası hangisidir?",
+        "choices": ["Asya", "Avrupa", "Antarktika", "Kuzey Amerika"],
+        "answer": "Antarktika"
+    },
+    {
+        "topic": "Fizik",
+        "question": "Yer çekimi ivmesi yaklaşık kaç m/s²’dir?",
+        "choices": ["8.91", "9.81", "10.5", "11.2"],
+        "answer": "9.81"
+    },
+    {
+        "topic": "Ekonomi",
+        "question": "Dünyanın en büyük borsası hangi ülkededir?",
+        "choices": ["Japonya", "Amerika Birleşik Devletleri", "İngiltere", "Çin"],
+        "answer": "Amerika Birleşik Devletleri"
+    },
+    {
+        "topic": "Biyoloji",
+        "question": "DNA’nın yapısını keşfeden bilim insanları kimlerdir?",
+        "choices": ["Newton ve Einstein", "Watson ve Crick", "Bohr ve Schrödinger", "Pasteur ve Lavoisier"],
+        "answer": "Watson ve Crick"
+    },
+    {
+        "topic": "Sinema",
+        "question": "Dünyada en çok gişe hasılatı yapan film hangisidir?",
+        "choices": ["Titanic", "Avengers: Endgame", "Avatar", "Star Wars"],
+        "answer": "Avatar"
+    },
+    {
+        "topic": "Coğrafya - Türkiye",
+        "question": "Türkiye’nin en büyük gölü hangisidir?",
+        "choices": ["Tuz Gölü", "Van Gölü", "Beyşehir Gölü", "Sapanca Gölü"],
+        "answer": "Van Gölü"
+    },
+    {
+        "topic": "Tıp",
+        "question": "İnsan vücudunda en fazla bulunan mineral nedir?",
+        "choices": ["Kalsiyum", "Demir", "Magnezyum", "Potasyum"],
+        "answer": "Kalsiyum"
+    },
+    {
+        "topic": "Bilgisayar Bilimleri",
+        "question": "İlk modern işletim sistemi hangisidir?",
+        "choices": ["Windows", "Linux", "Unix", "MS-DOS"],
+        "answer": "Unix"
+    },
+    {
+        "topic": "Matematik",
+        "question": "5 ile 3'ün toplamı kaçtır?",
+        "choices": ["6", "7", "8", "9"],
+        "answer": "8"
+    },
+    {
+        "topic": "Coğrafya",
+        "question": "En büyük okyanus hangisidir?",
+        "choices": ["Hint Okyanusu", "Atlantik Okyanusu", "Büyük Okyanus", "Arktik Okyanusu"],
+        "answer": "Büyük Okyanus"
+    },
+    {
+        "topic": "Hayvanlar Alemi",
+        "question": "Kediler hangi aileye aittir?",
+        "choices": ["Kanatlılar", "Kemirgenler", "Memeliler", "Sürüngenler"],
+        "answer": "Memeliler"
+    },
+    {
+        "topic": "Genel Kültür",
+        "question": "Dünyanın en büyük kıtası hangisidir?",
+        "choices": ["Avrupa", "Asya", "Afrika", "Güney Amerika"],
+        "answer": "Asya"
+    },
+    {
+        "topic": "Müzik",
+        "question": "Türk milli marşı hangisidir?",
+        "choices": ["10. Yıl Marşı", "İzmir Marşı", "İstiklal Marşı", "Gençlik Marşı"],
+        "answer": "İstiklal Marşı"
+    },
+    {
+        "topic": "Spor",
+        "question": "Bir futbol takımında kaç oyuncu sahada olur?",
+        "choices": ["9", "10", "11", "12"],
+        "answer": "11"
+    },
+    {
+        "topic": "Sanat",
+        "question": "Mona Lisa tablosunu kim yapmıştır?",
+        "choices": ["Pablo Picasso", "Vincent van Gogh", "Leonardo da Vinci", "Michelangelo"],
+        "answer": "Leonardo da Vinci"
+    },
+    {
+        "topic": "Tarih",
+        "question": "Türkiye Cumhuriyeti hangi yıl kurulmuştur?",
+        "choices": ["1919", "1920", "1923", "1938"],
+        "answer": "1923"
+    },
+    {
+        "topic": "Bilim",
+        "question": "Su hangi elementlerden oluşur?",
+        "choices": ["Hidrojen ve Oksijen", "Karbon ve Oksijen", "Azot ve Hidrojen", "Oksijen ve Karbon"],
+        "answer": "Hidrojen ve Oksijen"
+    },
+    {
+        "topic": "Astronomi",
+        "question": "Dünya hangi gezegenin etrafında döner?",
+        "choices": ["Ay", "Mars", "Güneş", "Jüpiter"],
+        "answer": "Güneş"
+    },
+    {
+        "topic": "Tarih",
+        "question": "Türkiye'nin ilk Cumhurbaşkanı kimdir?",
+        "choices": ["İsmet İnönü", "Mustafa Kemal Atatürk", "Celal Bayar", "Süleyman Demirel"],
+        "answer": "Mustafa Kemal Atatürk"
+    },
+    {
+        "topic": "Teknoloji",
+        "question": "İlk bilgisayar ne zaman icat edilmiştir?",
+        "choices": ["1940'lar", "1950'ler", "1960'lar", "1970'ler"],
+        "answer": "1940'lar"
+    },
+    {
+        "topic": "Türk Edebiyatı",
+        "question": "Karagöz ve Hacivat ne tür bir tiyatro türüdür?",
+        "choices": ["Dram", "Meddah", "Gölge Oyunu", "Orta Oyunu"],
+        "answer": "Gölge Oyunu"
+    },
+    {
+        "topic": "Spor",
+        "question": "Basketbol topu hangi şekildedir?",
+        "choices": ["Kare", "Üçgen", "Daire", "Oval"],
+        "answer": "Daire"
+    },
+    {
+        "topic": "Biyoloji",
+        "question": "İnsan vücudunda en büyük organ hangisidir?",
+        "choices": ["Kalp", "Akciğer", "Beyin", "Deri"],
+        "answer": "Deri"
+    },
+    {
+        "topic": "Kimya",
+        "question": "Periyodik tabloda 'O' hangi elementi temsil eder?",
+        "choices": ["Oksijen", "Altın", "Karbon", "Azot"],
+        "answer": "Oksijen"
+    },
+    {
+        "topic": "Eğlence",
+        "question": "Mickey Mouse hangi şirketin karakteridir?",
+        "choices": ["Warner Bros", "Disney", "Pixar", "DreamWorks"],
+        "answer": "Disney"
+    },
+    {
+        "topic": "Genel Kültür",
+        "question": "Deniz suyu neden tuzludur?",
+        "choices": ["Balıklar tuz ekler", "Yağmurdan dolayı", "Yer altı mineralleri nedeniyle", "Güneş ışığı yüzünden"],
+        "answer": "Yer altı mineralleri nedeniyle"
+    },
+    {
+        "topic": "Tarih",
+        "question": "Osmanlı Devleti hangi savaş sonrası resmen sona ermiştir?",
+        "choices": ["I. Dünya Savaşı", "Balkan Savaşları", "Kurtuluş Savaşı", "II. Dünya Savaşı"],
+        "answer": "Kurtuluş Savaşı"
+    },
+    {
+        "topic": "Matematik",
+        "question": "Bir dik üçgende hipotenüsün karesi diğer iki kenarın kareleri toplamına eşittir. Bu teorem kime aittir?",
+        "choices": ["Öklid", "Pisagor", "Tales", "Arşimet"],
+        "answer": "Pisagor"
+    },
+    {
+        "topic": "Coğrafya",
+        "question": "Aşağıdaki ülkelerden hangisinin toprakları hem Avrupa'da hem de Asya'da bulunur?",
+        "choices": ["İtalya", "Yunanistan", "Türkiye", "İspanya"],
+        "answer": "Türkiye"
+    },
+    {
+        "topic": "Biyoloji",
+        "question": "İnsan vücudunda oksijen taşıyan protein hangisidir?",
+        "choices": ["Keratin", "Hemoglobin", "Kollajen", "Miyozin"],
+        "answer": "Hemoglobin"
+    },
+    {
+        "topic": "Fizik",
+        "question": "Bir cismin hızının zamanla değişimine ne ad verilir?",
+        "choices": ["Kuvvet", "Hız", "İvme", "Yerçekimi"],
+        "answer": "İvme"
+    },
+    {
+        "topic": "Türk Edebiyatı",
+        "question": "Leyla ile Mecnun hikayesi ilk olarak hangi şair tarafından mesnevi şeklinde yazılmıştır?",
+        "choices": ["Fuzuli", "Şeyh Galip", "Mevlana", "Baki"],
+        "answer": "Fuzuli"
+    },
+    {
+        "topic": "Tarih",
+        "question": "Fatih Sultan Mehmet hangi şehri fethederek Osmanlı İmparatorluğu'nun başkenti yapmıştır?",
+        "choices": ["Bursa", "Edirne", "İstanbul", "Ankara"],
+        "answer": "İstanbul"
+    },
+    {
+        "topic": "Sanat",
+        "question": "Vincent van Gogh'un en ünlü tablolarından biri hangisidir?",
+        "choices": ["Mona Lisa", "Çığlık", "Yıldızlı Gece", "Guernica"],
+        "answer": "Yıldızlı Gece"
+    },
+    {
+        "topic": "Kimya",
+        "question": "Hangi element elmasın temel yapı taşıdır?",
+        "choices": ["Karbon", "Oksijen", "Hidrojen", "Azot"],
+        "answer": "Karbon"
+    },
+    {
+        "topic": "Astronomi",
+        "question": "Güneş sistemindeki en büyük gezegen hangisidir?",
+        "choices": ["Mars", "Venüs", "Jüpiter", "Satürn"],
+        "answer": "Jüpiter"
+    },
+    {
+        "topic": "Ekonomi",
+        "question": "Dünyanın en büyük ekonomisine sahip ülkesi hangisidir?",
+        "choices": ["Almanya", "Çin", "ABD", "Japonya"],
+        "answer": "ABD"
+    },
+    {
+        "topic": "Felsefe",
+        "question": "Platon'un 'İdeal Devlet' anlayışını anlattığı eseri hangisidir?",
+        "choices": ["Devlet", "Ethica", "Nikomakhos’a Etik", "Leviathan"],
+        "answer": "Devlet"
+    },
+    {
+        "topic": "Spor",
+        "question": "Formula 1 yarışlarında en fazla dünya şampiyonluğu kazanan pilot kimdir?",
+        "choices": ["Michael Schumacher", "Lewis Hamilton", "Ayrton Senna", "Sebastian Vettel"],
+        "answer": "Lewis Hamilton"
+    },
+    {
+        "topic": "Türk Tarihi",
+        "question": "1071 Malazgirt Savaşı'nda Bizans İmparatoru kimdi?",
+        "choices": ["I. Aleksios", "IV. Haçlı", "IX. Konstantinos", "IV. Romen Diyojen"],
+        "answer": "IV. Romen Diyojen"
+    },
+    {
+        "topic": "Teknoloji",
+        "question": "İlk programlanabilir bilgisayar hangi yılda icat edilmiştir?",
+        "choices": ["1936", "1945", "1951", "1969"],
+        "answer": "1936"
+    },
+    {
+        "topic": "Coğrafya",
+        "question": "Aşağıdaki dağlardan hangisi volkanik bir dağdır?",
+        "choices": ["Everest", "Ararat", "Kilimanjaro", "Elbruz"],
+        "answer": "Kilimanjaro"
+    },
+    {
+        "topic": "Müzik",
+        "question": "Klasik müziğin 'Dört Mevsim' adlı eseri hangi besteciye aittir?",
+        "choices": ["Bach", "Mozart", "Vivaldi", "Beethoven"],
+        "answer": "Vivaldi"
+    },
+    {
+        "topic": "Tarih",
+        "question": "Magna Carta hangi ülkede imzalanmıştır?",
+        "choices": ["Fransa", "Almanya", "İngiltere", "İtalya"],
+        "answer": "İngiltere"
+    },
+    {
+        "topic": "Bilim",
+        "question": "Albert Einstein hangi teorisi ile ünlüdür?",
+        "choices": ["Newton'un Hareket Kanunları", "Görelilik Teorisi", "Termodinamik Kanunları", "Kuantum Mekaniği"],
+        "answer": "Görelilik Teorisi"
+    },
+    {
+        "topic": "Sinema",
+        "question": "Oscar ödüllerinde En İyi Film dalında ödül kazanan ilk animasyon filmi hangisidir?",
+        "choices": ["Toy Story", "Shrek", "Finding Nemo", "The Lion King"],
+        "answer": "Shrek"
+    },
+    {
+        "topic": "Matematik",
+        "question": "2 + 2 kaç eder?",
+        "choices": ["3", "4", "5", "6"],
+        "answer": "4"
+    },
+    {
+        "topic": "Coğrafya",
+        "question": "Deniz suyu hangi tadı içerir?",
+        "choices": ["Tatlı", "Acı", "Ekşi", "Tuzlu"],
+        "answer": "Tuzlu"
+    },
+    {
+        "topic": "Biyoloji",
+        "question": "İnsanlar hangi organıyla nefes alır?",
+        "choices": ["Böbrek", "Karaciğer", "Akciğer", "Mide"],
+        "answer": "Akciğer"
+    },
+    {
+        "topic": "Tarih",
+        "question": "Türkiye Cumhuriyeti’nin kurucusu kimdir?",
+        "choices": ["Yavuz Sultan Selim", "Fatih Sultan Mehmet", "Mustafa Kemal Atatürk", "Kanuni Sultan Süleyman"],
+        "answer": "Mustafa Kemal Atatürk"
+    },
+    {
+        "topic": "Fizik",
+        "question": "Yerçekimi kuvvetini kim keşfetmiştir?",
+        "choices": ["Newton", "Einstein", "Galileo", "Tesla"],
+        "answer": "Newton"
+    },
+    {
+        "topic": "Türkçe",
+        "question": "'Elma' kelimesi hangi tür meyveyi ifade eder?",
+        "choices": ["Sebze", "Meyve", "Tahıl", "Baklagil"],
+        "answer": "Meyve"
+    },
+    {
+        "topic": "Sanat",
+        "question": "Mona Lisa tablosunu hangi ressam yapmıştır?",
+        "choices": ["Van Gogh", "Leonardo da Vinci", "Picasso", "Michelangelo"],
+        "answer": "Leonardo da Vinci"
+    },
+    {
+        "topic": "Astronomi",
+        "question": "Dünya hangi gezegenin etrafında döner?",
+        "choices": ["Mars", "Venüs", "Güneş", "Ay"],
+        "answer": "Güneş"
+    },
+    {
+        "topic": "Spor",
+        "question": "Futbol kaç kişiyle oynanır?",
+        "choices": ["9", "10", "11", "12"],
+        "answer": "11"
+    },
+    {
+        "topic": "Kimya",
+        "question": "Su hangi iki elementten oluşur?",
+        "choices": ["Oksijen ve Karbon", "Hidrojen ve Azot", "Oksijen ve Hidrojen", "Helyum ve Oksijen"],
+        "answer": "Oksijen ve Hidrojen"
+    },
+    {
+        "topic": "Müzik",
+        "question": "'Kır Zincirlerini' şarkısını hangi sanatçı seslendirmiştir?",
+        "choices": ["Tarkan", "Barış Manço", "MFÖ", "Sezen Aksu"],
+        "answer": "Tarkan"
+    },
+    {
+        "topic": "Teknoloji",
+        "question": "Google hangi yıl kurulmuştur?",
+        "choices": ["1998", "2000", "2005", "2010"],
+        "answer": "1998"
+    },
+    {
+        "topic": "Bilim",
+        "question": "Hangi gezegen Güneş Sistemi’ndeki en küçük gezegendir?",
+        "choices": ["Mars", "Venüs", "Merkür", "Neptün"],
+        "answer": "Merkür"
+    },
+    {
+        "topic": "Sinema",
+        "question": "Harry Potter serisinde baş karakterin soyadı nedir?",
+        "choices": ["Weasley", "Dumbledore", "Potter", "Malfoy"],
+        "answer": "Potter"
+    },
+    {
+        "topic": "Coğrafya",
+        "question": "En uzun nehri olan ülke hangisidir?",
+        "choices": ["Brezilya", "Mısır", "ABD", "Çin"],
+        "answer": "Mısır"
+    },
+    {
+        "topic": "Tarih",
+        "question": "İstanbul’u fetheden Osmanlı padişahı kimdir?",
+        "choices": ["Yavuz Sultan Selim", "Kanuni Sultan Süleyman", "Fatih Sultan Mehmet", "II. Abdülhamit"],
+        "answer": "Fatih Sultan Mehmet"
+    },
+    {
+        "topic": "Genel Kültür",
+        "question": "Türkiye'nin en büyük gölü hangisidir?",
+        "choices": ["Van Gölü", "Tuz Gölü", "Beyşehir Gölü", "Sapanca Gölü"],
+        "answer": "Van Gölü"
+    },
+    {
+        "topic": "Edebiyat",
+        "question": "Nazım Hikmet hangi türde eserler vermiştir?",
+        "choices": ["Roman", "Şiir", "Hikâye", "Deneme"],
+        "answer": "Şiir"
+    },
+    {
+        "topic": "Tarih",
+        "question": "Osmanlı Devleti’nde ilk anayasa hangi yıl yürürlüğe girmiştir?",
+        "choices": ["1839", "1876", "1923", "1908"],
+        "answer": "1876"
+    },
+    {
+        "topic": "Matematik",
+        "question": "Bir üçgenin iç açılarının toplamı kaç derecedir?",
+        "choices": ["90", "120", "180", "360"],
+        "answer": "180"
+    },
+    {
+        "topic": "Coğrafya",
+        "question": "Aşağıdaki ülkelerden hangisi tamamen Avrupa kıtasında yer almaktadır?",
+        "choices": ["Türkiye", "Rusya", "Fransa", "Kazakistan"],
+        "answer": "Fransa"
+    },
+    {
+        "topic": "Fizik",
+        "question": "Sesin bir madde içinde yayılma hızı en yüksek hangi ortamda olur?",
+        "choices": ["Hava", "Su", "Cam", "Demir"],
+        "answer": "Demir"
+    },
+    {
+        "topic": "Genel Kültür",
+        "question": "Hangisi Türkiye’de doğal afetler konusunda yetkili bir kurumdur?",
+        "choices": ["AFAD", "TÜİK", "TEMA", "DSİ"],
+        "answer": "AFAD"
+    },
+    {
+        "topic": "Kimya",
+        "question": "Elementlerin periyodik cetvelde sıralanmasında temel alınan özellik nedir?",
+        "choices": ["Atom numarası", "Yoğunluk", "Elektron sayısı", "Kimyasal bağ türü"],
+        "answer": "Atom numarası"
+    },
+    {
+        "topic": "Müzik",
+        "question": "Hangisi Wolfgang Amadeus Mozart’ın bestelerinden biridir?",
+        "choices": ["Fidelio", "Sihirli Flüt", "9. Senfoni", "Bolero"],
+        "answer": "Sihirli Flüt"
+    },
+    {
+        "topic": "Biyoloji",
+        "question": "İnsan vücudundaki en büyük iç organ hangisidir?",
+        "choices": ["Böbrek", "Karaciğer", "Mide", "Akciğer"],
+        "answer": "Karaciğer"
+    },
+    {
+        "topic": "Edebiyat",
+        "question": "Hangisi 'Saatleri Ayarlama Enstitüsü' romanının yazarıdır?",
+        "choices": ["Orhan Pamuk", "Halit Ziya Uşaklıgil", "Ahmet Hamdi Tanpınar", "Reşat Nuri Güntekin"],
+        "answer": "Ahmet Hamdi Tanpınar"
+    },
+    {
+        "topic": "Spor",
+        "question": "UEFA Şampiyonlar Ligi’ni kazanan ilk Türk futbol takımı hangisidir?",
+        "choices": ["Galatasaray", "Beşiktaş", "Fenerbahçe", "Trabzonspor"],
+        "answer": "Galatasaray"
+    },
+    {
+        "topic": "Teknoloji",
+        "question": "İlk programlanabilir bilgisayar hangi yılda geliştirilmiştir?",
+        "choices": ["1936", "1951", "1969", "1984"],
+        "answer": "1936"
+    },
+    {
+        "topic": "Tarih",
+        "question": "Hangisi Türkiye Cumhuriyeti’nin ilk meclis başkanıdır?",
+        "choices": ["Fevzi Çakmak", "Mustafa Kemal Atatürk", "İsmet İnönü", "Ali Fethi Okyar"],
+        "answer": "Mustafa Kemal Atatürk"
+    },
+    {
+        "topic": "Astronomi",
+        "question": "Güneş sistemindeki en sıcak gezegen hangisidir?",
+        "choices": ["Merkür", "Venüs", "Mars", "Jüpiter"],
+        "answer": "Venüs"
+    },
+    {
+        "topic": "Sinema",
+        "question": "Hangisi 1994 yapımı kült film 'Pulp Fiction'ın yönetmenidir?",
+        "choices": ["Steven Spielberg", "Quentin Tarantino", "Martin Scorsese", "Francis Ford Coppola"],
+        "answer": "Quentin Tarantino"
+    },
+    {
+        "topic": "Mitoloji",
+        "question": "Hangisi Yunan mitolojisinde deniz tanrısıdır?",
+        "choices": ["Zeus", "Poseidon", "Hades", "Apollo"],
+        "answer": "Poseidon"
+    },
+    {
+        "topic": "Ekonomi",
+        "question": "Dünya Bankası’nın merkezi hangi ülkededir?",
+        "choices": ["Almanya", "ABD", "İngiltere", "Fransa"],
+        "answer": "ABD"
+    },
+    {
+        "topic": "Coğrafya",
+        "question": "Türkiye’nin en uzun nehri hangisidir?",
+        "choices": ["Fırat", "Dicle", "Kızılırmak", "Sakarya"],
+        "answer": "Kızılırmak"
+    },
+    {
+        "topic": "Edebiyat",
+        "question": "Hangisi Orhan Veli Kanık’ın eserlerinden biridir?",
+        "choices": ["Kürk Mantolu Madonna", "Garip", "İçimizdeki Şeytan", "Aşk-ı Memnu"],
+        "answer": "Garip"
+    },
+    {
+        "topic": "Bilim",
+        "question": "DNA’nın yapısı ilk kez hangi bilim insanları tarafından açıklanmıştır?",
+        "choices": ["Newton ve Galileo", "Watson ve Crick", "Darwin ve Mendel", "Bohr ve Rutherford"],
+        "answer": "Watson ve Crick"
+    },
+    {
+        "topic": "Tarih",
+        "question": "İlk Osmanlı padişahı Osman Gazi'nin ölüm tarihi hangi yıldır?",
+        "choices": ["1326", "1348", "1402", "1337"],
+        "answer": "1326"
+    },
+    {
+        "topic": "Matematik",
+        "question": "Bir küpün hacmi 125 cm³ ise, kenar uzunluğu kaç cm’dir?",
+        "choices": ["4", "5", "6", "7"],
+        "answer": "5"
+    },
+    {
+        "topic": "Coğrafya",
+        "question": "Dünyanın en derin denizi hangisidir?",
+        "choices": ["Karadeniz", "Hindistan Okyanusu", "Pasifik Okyanusu", "Bering Denizi"],
+        "answer": "Hindistan Okyanusu"
+    },
+    {
+        "topic": "Fizik",
+        "question": "Bir fotonun enerjisini hesaplamak için hangi formül kullanılır?",
+        "choices": ["E = mc²", "E = hf", "E = mv²", "E = kx"],
+        "answer": "E = hf"
+    },
+    {
+        "topic": "Kimya",
+        "question": "Hangisi en hafif alkali metal elementidir?",
+        "choices": ["Lityum", "Sodyum", "Potasyum", "Hidrojen"],
+        "answer": "Lityum"
+    },
+    {
+        "topic": "Edebiyat",
+        "question": "Marquez’in ‘Yüzyıllık Yalnızlık’ romanındaki ana karakter kimdir?",
+        "choices": ["José Arcadio Buendía", "Aureliano Buendía", "Fernanda del Carpio", "Ursula Iguaran"],
+        "answer": "José Arcadio Buendía"
+    },
+    {
+        "topic": "Müzik",
+        "question": "Ludwig van Beethoven’ın '9. Senfoni'sinin final bölümünde kullanılan şarkı hangisidir?",
+        "choices": ["Ode to Joy", "Fur Elise", "Symphony No.5", "Moonlight Sonata"],
+        "answer": "Ode to Joy"
+    },
+    {
+        "topic": "Astronomi",
+        "question": "Hangisi Neptün gezegeninin keşfedilmesinin ardından, ilk kez bir teleskopla keşfedilen gezegen oldu?",
+        "choices": ["Uranüs", "Satürn", "Venüs", "Mars"],
+        "answer": "Uranüs"
+    },
+    {
+        "topic": "Tarih",
+        "question": "Büyük Alexandros’un fetihlerinin en batıya kadar ulaştığı yer neresidir?",
+        "choices": ["İspanya", "İran", "Hindistan", "Mısır"],
+        "answer": "Hindistan"
+    },
+    {
+        "topic": "Felsefe",
+        "question": "Hangi felsefi okul, her şeyin ilk prensibinin su olduğunu iddia etmiştir?",
+        "choices": ["Epistemoloji", "Stoacılık", "Sokratizm", "Milet Okulu"],
+        "answer": "Milet Okulu"
+    },
+    {
+        "topic": "Mitoloji",
+        "question": "Yunan mitolojisinde, Hades’in karısı kimdir?",
+        "choices": ["Afrodit", "Demeter", "Hera", "Persephone"],
+        "answer": "Persephone"
+    },
+    {
+        "topic": "Kimya",
+        "question": "Mendeleev’in Periyodik Tablo’da hangi element, 1. grubun ilk elementi olarak yer almıştır?",
+        "choices": ["Hidrojen", "Lityum", "Asetilen", "Sodyum"],
+        "answer": "Hidrojen"
+    },
+    {
+        "topic": "Tarih",
+        "question": "Fransız Devrimi'nin ilk aşaması olarak kabul edilen olay nedir?",
+        "choices": ["Bastille Hapishanesi'nin zaptı", "Kraliçe Marie Antoinette'in idamı", "Paris Komünü’nün kurulması", "Louis XVI’nın tahttan feragati"],
+        "answer": "Bastille Hapishanesi'nin zaptı"
+    },
+    {
+        "topic": "Sanat",
+        "question": "İzlenimcilik akımının en önemli sanatçılarından biri olan Claude Monet, hangi tabloları ile tanınmıştır?",
+        "choices": ["Guernica", "İzlenim: Gün Doğumu", "Son Akşam Yemeği", "Mona Lisa"],
+        "answer": "İzlenim: Gün Doğumu"
+    },
+    {
+        "topic": "Coğrafya",
+        "question": "En büyük yüzölçümüne sahip ülke hangisidir?",
+        "choices": ["Rusya", "Kanada", "Çin", "Amerika Birleşik Devletleri"],
+        "answer": "Rusya"
+    },
+    {
+        "topic": "Bilim",
+        "question": "Hangisi ‘Büyük Patlama’ (Big Bang) teorisini ilk ortaya atan bilim insanıdır?",
+        "choices": ["Albert Einstein", "Isaac Newton", "Edwin Hubble", "Georges Lemaître"],
+        "answer": "Georges Lemaître"
+    },
+    {
+        "topic": "Fizik",
+        "question": "Bir parçacığın hızının ışık hızına yakın olduğu durumdaki enerjisini hesaplamak için hangi denklem kullanılır?",
+        "choices": ["E = mc²", "E = hf", "E = γmc²", "E = mv²"],
+        "answer": "E = γmc²"
+    },
+    {
+        "topic": "Matematik",
+        "question": "Riemann Hipotezi, hangi matematiksel nesnenin sıfırlarını incelemeye odaklanır?",
+        "choices": ["Karmaşık sayı düzlemi", "Doğal sayılar", "Reel sayılar", "Polinomlar"],
+        "answer": "Karmaşık sayı düzlemi"
+    },
+    {
+        "topic": "Tarih",
+        "question": "Osmanlı İmparatorluğu'nun resmi olarak sona erdiği tarih nedir?",
+        "choices": ["1914", "1923", "1927", "1918"],
+        "answer": "1923"
+    },
+    {
+        "topic": "Kimya",
+        "question": "Hangisi, atom teorisinin modern halini oluşturan Schrödinger denkleminin bir çözümüdür?",
+        "choices": ["Elektron bulutları", "Elektron yolları", "Hidrojen spektrumu", "Proton yerleşimleri"],
+        "answer": "Elektron bulutları"
+    },
+    {
+        "topic": "Coğrafya",
+        "question": "Dünyanın en büyük sıcak çölü olan Sahra Çölü, hangi ülkenin topraklarında en geniş alana yayılmaktadır?",
+        "choices": ["Cezayir", "Mısır", "Libya", "Çad"],
+        "answer": "Cezayir"
+    },
+    {
+        "topic": "Felsefe",
+        "question": "Immanuel Kant’ın ‘Ahlak Yasası’ konsepti hangi felsefi akım ile ilişkilidir?",
+        "choices": ["Empirizm", "Rasyonalizm", "Deontoloji", "Egzistansiyalizm"],
+        "answer": "Deontoloji"
+    },
+    {
+        "topic": "Astronomi",
+        "question": "Hangi galaksi, Milky Way galaksisine en yakın büyük galaksidir?",
+        "choices": ["Andromeda Galaksisi", "Sombrero Galaksisi", "Sarmal Galaksi", "Virgo Galaksisi"],
+        "answer": "Andromeda Galaksisi"
+    },
+    {
+        "topic": "Matematik",
+        "question": "Fermat'ın Son Teoremi'ni kanıtlamak için hangi matematikçi 1994 yılında bir çözüm sundu?",
+        "choices": ["Andrew Wiles", "Pierre de Fermat", "John von Neumann", "David Hilbert"],
+        "answer": "Andrew Wiles"
+    },
+    {
+        "topic": "Tarih",
+        "question": "Mısır'daki Giza Piramitleri, hangi firavunun emriyle inşa edilmiştir?",
+        "choices": ["Keops", "Kefren", "Mikerinos", "Ramses II"],
+        "answer": "Keops"
+    },
+    {
+        "topic": "Kimya",
+        "question": "Atom altı parçacıklardan biri olan Higgs bozonu, hangi fiziksel kütle özelliklerini açıklar?",
+        "choices": ["Kütle kazanma", "Elektrik yükü", "İnertlik", "Manyetik alan"],
+        "answer": "Kütle kazanma"
+    },
+    {
+        "topic": "Fizik",
+        "question": "Bir kara deliğin etrafındaki ışık eğrisinin neden eğildiği, hangi fenomen ile açıklanır?",
+        "choices": ["Kuantum Mekaniği", "Yüksek Enerji Fizikleri", "Genel Görelilik", "Mikrogravite"],
+        "answer": "Genel Görelilik"
+    },
+    {
+        "topic": "Tarih",
+        "question": "Hangisi, Roma İmparatorluğu'nun ilk İmparatoru olarak kabul edilir?",
+        "choices": ["Julius Caesar", "Augustus", "Nero", "Tiberius"],
+        "answer": "Augustus"
+    },
+    {
+        "topic": "Edebiyat",
+        "question": "‘Ulysses’ adlı eserin yazarı kimdir?",
+        "choices": ["James Joyce", "Virginia Woolf", "Samuel Beckett", "Marcel Proust"],
+        "answer": "James Joyce"
+    },
+    {
+        "topic": "Matematik",
+        "question": "Bir Fibonacci dizisinin her sayısı, kendisinden önceki iki sayının toplamına eşittir. İlk 10 sayısını yazdığınızda, toplam kaç eder?",
+        "choices": ["88", "123", "144", "233"],
+        "answer": "88"
+    },
+    {
+        "topic": "Tarih",
+        "question": "Aşağıdaki hangi devlet, Çekoslovakya'dan önceki tarihlerde var olan bir imparatorluktu?",
+        "choices": ["Macaristan Krallığı", "Osmanlı İmparatorluğu", "Avusturya-Macaristan İmparatorluğu", "Polonya Krallığı"],
+        "answer": "Avusturya-Macaristan İmparatorluğu"
+    }
+]
