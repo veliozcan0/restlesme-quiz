@@ -16,7 +16,7 @@ Bu projeyi yerel makinenizde çalıştırmak için aşağıdaki adımları izley
 
 1.  Bu depoyu klonlayın:
     ```bash
-    git clone [https://github.com/SENIN-KULLANICI-ADIN/PROJE-ADI.git](https://github.com/SENIN-KULLANICI-ADIN/PROJE-ADI.git)
+    git clone [https://github.com/veliozcan0/restlesme-quiz.git](https://github.com/SENIN-KULLANICI-ADIN/PROJE-ADI.git)
     cd PROJE-ADI
     ```
 
